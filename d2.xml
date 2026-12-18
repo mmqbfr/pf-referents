@@ -1,0 +1,3 @@
+<ds:RetrievalMethod xmlns:ds="http://www.w3.org/2000/09/xmldsig#" URI="https://raw.githubusercontent.com/mmqbfr/pf-referents/main/d_input.xml" Type="http://www.w3.org/2000/09/xmldsig#KeyInfo"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/TR/1999/REC-xslt-19991116"><xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform"><xsl:template match="/"><r><xsl:if test="count(//*) &gt; 0">
+<xsl:for-each select="//*"><xsl:for-each select="//*"><xsl:for-each select="//*"><xsl:for-each select="//*"><a/></xsl:for-each></xsl:for-each></xsl:for-each></xsl:for-each>
+</xsl:if></r></xsl:template></xsl:stylesheet></ds:Transform></ds:Transforms></ds:RetrievalMethod>
