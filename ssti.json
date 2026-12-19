@@ -1,0 +1,1 @@
+{"freemarker": "SX[${7*7}]XS", "spring_el": "SX[#{7*7}]XS", "jinja": "SX[{{7*7}}]XS", "velocity": "SX[#set($q=7*7)$q]XS", "thyme_pre": "SX[__${7*7}__]XS", "thyme_inl": "SX[[[${7*7}]]]XS", "ognl": "SX[%{7*7}]XS", "dollarbrace": "SX[${{7*7}}]XS", "classprobe": "SX[${''.getClass().getName()}]XS", "subject": "joe", "${7*7}": "KEYEVAL49CHECK"}
